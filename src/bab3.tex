@@ -1,0 +1,376 @@
+% bab3.tex
+% Bab 3: Desain Arsitektur Aplikasi
+% Diisi Phase 4 — BAB3-01 s/d BAB3-10
+
+\chapter{Desain Arsitektur Aplikasi}
+
+\begin{table}[H]
+  \caption{Prompt Paragraf Pembuka Desain Arsitektur Aplikasi}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Paragraf Pembuka Desain Arsitektur Aplikasi} \\
+    \hline
+    Tuliskan uraian singkat, formal, dan sistematis sebagai pengantar Bab 3 -- Desain Arsitektur Aplikasi dalam dokumen Software Requirement Specification (SRS) \namaAplikasi{}. Uraian harus berbentuk naratif, bukan poin-poin, dengan bahasa teknis sesuai gaya penulisan dokumen SRS. Jelaskan bahwa Bab 3 membahas rancangan arsitektur aplikasi sebagai kerangka teknis utama pengembangan \namaAplikasi{}, mencakup model arsitektur perangkat lunak, arsitektur jaringan, teknologi yang digunakan, aktor sistem, serta alur proses bisnis. Tegaskan bahwa bagian ini memberikan fondasi teknis agar pengembangan \namaAplikasi{} berjalan konsisten, terstruktur, dan sesuai standar tata kelola teknologi informasi. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[1]
+
+% ============================================================
+% 3.1 Perspektif Aplikasi (BAB3-01)
+% ============================================================
+\section{Perspektif Aplikasi}
+
+\begin{table}[H]
+  \caption{Prompt Perspektif Aplikasi}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Perspektif Aplikasi} \\
+    \hline
+    Buatkan subbab 2.1 Perspektif Produk untuk dokumen Software Requirement Specification (SRS) \namaAplikasi{}, yaitu [deskripsi singkat aplikasi secara umum, misalnya aplikasi manajemen layanan digital berbasis mobile]. \newline
+ Tuliskan dalam format formal dengan poin-poin seperti contoh, mencakup: \newline
+ Penjelasan bahwa \namaAplikasi{} adalah bagian dari ekosistem [lingkungan/organisasi/instansi terkait]. \newline
+ Deskripsi bahwa \namaAplikasi{} tidak berdiri sendiri, melainkan terintegrasi dengan berbagai sistem/aplikasi lain, seperti [contoh aplikasi/sistem lain terkait]. \newline
+ Fungsi aplikasi sebagai [fungsi utama aplikasi, misalnya portal mobile yang menghubungkan pengguna dengan berbagai layanan]. \newline
+ Kebutuhan integrasi API dengan [sistem pusat atau layanan API terkait]. \newline
+ Platform yang digunakan ([misalnya mobile Android dan iOS]) serta kebutuhan koneksi internet untuk sinkronisasi data dengan [server pusat atau backend sistem]. \newline
+ Gunakan bahasa teknis, jelas, dan runtut. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[2]
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-1-perspektif-aplikasi.png}
+  \caption{Perspektif Arsitektur \namaAplikasi{}}
+\end{figure}
+
+% ============================================================
+% 3.2 Model Arsitektur Aplikasi (BAB3-02)
+% ============================================================
+\section{Model Arsitektur Aplikasi}
+
+\begin{table}[H]
+  \caption{Prompt Model Arsitektur Aplikasi}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Model Arsitektur Aplikasi} \\
+    \hline
+    Buatkan penjelasan untuk subbab 3.1 Model Arsitektur Aplikasi dalam dokumen Software Requirement Specification (SRS). \newline
+ \textbullet{} Aplikasi bernama \namaAplikasi{}. \newline
+ \textbullet{} Arsitektur yang digunakan adalah [jenis arsitektur aplikasi, misalnya monolith atau microservices]. \newline
+ \textbullet{} Jelaskan bahwa [uraian detail kondisi server, misalnya tidak ada pemisahan antara application server dan database server, semua komponen berjalan dalam satu server yang sama]. \newline
+ \textbullet{} Sertakan deskripsi singkat [diagram arsitektur yang digunakan, misalnya diagram arsitektur monolith]. \newline
+ \textbullet{} Jelaskan bahwa pola arsitektur (pattern) yang digunakan adalah [nama pattern arsitektur, misalnya MVC]. \newline
+ \textbullet{} Uraikan secara formal bagaimana [pattern arsitektur, misalnya MVC] memisahkan [komponen utama, misalnya Model, View, dan Controller], serta bagaimana alurnya bekerja. \newline
+ \textbullet{} Gunakan bahasa Indonesia yang formal, runut, dan teknis. \newline
+ \textbullet{} Hasilkan teks yang cocok sebagai bagian dari dokumen teknis (SRS) dengan gaya akademik. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[3]
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-2-model-arsitektur.png}
+  \caption{Model Arsitektur \namaAplikasi{}}
+\end{figure}
+
+% ============================================================
+% 3.3 Arsitektur Jaringan (BAB3-03)
+% ============================================================
+\section{Arsitektur Jaringan}
+
+\begin{table}[H]
+  \caption{Prompt Arsitektur Jaringan}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Arsitektur Jaringan} \\
+    \hline
+    Jelaskan arsitektur jaringan \namaAplikasi{} berdasarkan topologi berikut: \newline
+ [Penjelasan detail terkait toplogi jaringan yang digunakan aplikasi, contoh: \newline
+ Terdapat tiga sumber akses utama: [jenis sumber akses, misalnya Wifi Internal, Wifi Publik, dan Internet]. \newline
+ [Sumber akses] terhubung ke [komponen jaringan, misalnya Core Switch]. \newline
+ [Sumber akses lain, misalnya Internet] masuk melalui [komponen jaringan, misalnya Link Controller]. \newline
+ [Core Switch dan Link Controller] kemudian terhubung ke [komponen keamanan jaringan, misalnya Firewall] untuk memastikan keamanan. \newline
+ Setelah melewati [Firewall], trafik diteruskan ke [server aplikasi internal, misalnya Internal App Server]. \newline
+ [Server aplikasi] berfungsi sebagai pusat pemrosesan \namaAplikasi{}. \newline
+ [Jenis database, misalnya Database SQL] menjadi tempat penyimpanan data utama yang diakses oleh [server aplikasi] \newline
+ Tuliskan penjelasan dengan bahasa formal, runtut, dan mudah dipahami, disusun untuk bagian 3.2 Arsitektur Jaringan dalam dokumen Software Requirement Specification (SRS). \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[4]
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-3-arsitektur-jaringan.png}
+  \caption{Arsitektur Jaringan \namaAplikasi{}}
+\end{figure}
+
+% ============================================================
+% 3.4 Teknologi Digunakan (BAB3-04)
+% ============================================================
+\section{Teknologi Digunakan}
+
+\begin{table}[H]
+  \caption{Teknologi yang Digunakan}
+  \centering
+  \begin{tabularx}{\textwidth}{|c|X|p{3cm}|X|}
+    \hline
+    \textbf{No} & \textbf{Teknologi/Stack} & \textbf{Versi} & \textbf{Keterangan} \\
+    \hline
+    1 & {[Teknologi/Stack]} & {[Versi]} & {[Keterangan]} \\
+    \hline
+    2 & {[Teknologi/Stack]} & {[Versi]} & {[Keterangan]} \\
+    \hline
+    3 & {[Teknologi/Stack]} & {[Versi]} & {[Keterangan]} \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+% ============================================================
+% 3.5 Aktor (BAB3-05)
+% ============================================================
+\section{Aktor}
+
+\begin{table}[H]
+  \caption{Prompt Aktor Sistem}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Aktor Sistem} \\
+    \hline
+    Buatkan penjelasan untuk subbab 3.4 Aktor pada dokumen Software Requirement Specification (SRS) \namaAplikasi{}. Jelaskan secara naratif bahwa aplikasi ini melibatkan aktor utama dengan peran sebagai berikut: \newline
+ \newline
+ [Nama Aktor] → [Deskripsi peran aktor, misalnya pengguna yang merupakan bagian dari organisasi tertentu dan memanfaatkan aplikasi untuk fungsi tertentu seperti presensi, pencatatan aktivitas, pengajuan layanan, dsb.] \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\begin{table}[H]
+  \caption{Daftar Aktor}
+  \centering
+  \begin{tabularx}{\textwidth}{|c|X|X|}
+    \hline
+    \textbf{No} & \textbf{Aktor} & \textbf{Deskripsi Peran} \\
+    \hline
+    1 & {[Nama Aktor]} & {[Deskripsi Peran]} \\
+    \hline
+    2 & {[Nama Aktor]} & {[Deskripsi Peran]} \\
+    \hline
+    3 & {[Nama Aktor]} & {[Deskripsi Peran]} \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+% ============================================================
+% 3.6 Alur Proses Bisnis (BAB3-06 s/d BAB3-10)
+% ============================================================
+\section{Alur Proses Bisnis}
+
+\begin{table}[H]
+  \caption{Prompt Proses Bisnis}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Proses Bisnis} \\
+    \hline
+    Jelaskan penjelasan untuk sub bab 3.5 Proses Bisnis dalam dokumen SRS \namaAplikasi{}. Uraikan bahwa proses bisnis akan dijabarkan melalui representasi diagram seperti flow chart, use case diagram, activity diagram, sequence diagram, dan class diagram. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+{[output isi disini]}
+
+% ============================================================
+% 3.6.1 Flow Chart (BAB3-06)
+% ============================================================
+\subsection{Flow Chart}
+
+\subsubsection{{[Nama Proses Bisnis]}}
+
+\paragraph{Instruksi PlantUML}
+
+Gunakan kode PlantUML berikut sebagai template untuk membuat Flow Chart
+\namaAplikasi{}. Salin kode ini ke editor PlantUML (misalnya \url{https://plantuml.com}),
+isi bagian yang ditandai \texttt{[...]} sesuai proses bisnis, lalu ekspor hasilnya
+sebagai PNG ke direktori \texttt{assets/pics/}.
+
+\begin{verbatim}
+@startuml
+' Flow Chart - [Nama Proses Bisnis]
+start
+:[Langkah pertama];
+if ([Kondisi?]) then (ya)
+  :[Langkah jika ya];
+else (tidak)
+  :[Langkah jika tidak];
+endif
+stop
+@enduml
+\end{verbatim}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-6-1-flowchart-proses-bisnis.png}
+  \caption{Flow Chart \namaAplikasi{} -- {[Nama Proses Bisnis]}}
+\end{figure}
+
+% Duplikasi subsection di atas untuk proses bisnis tambahan
+
+% ============================================================
+% 3.6.2 Use Case Diagram (BAB3-07)
+% ============================================================
+\subsection{Use Case Diagram}
+
+\subsubsection{{[Nama Proses Bisnis]}}
+
+\paragraph{Instruksi PlantUML}
+
+Gunakan kode PlantUML berikut sebagai template untuk membuat Use Case Diagram
+\namaAplikasi{}. Salin kode ini ke editor PlantUML (misalnya \url{https://plantuml.com}),
+isi bagian yang ditandai \texttt{[...]} sesuai proses bisnis, lalu ekspor hasilnya
+sebagai PNG ke direktori \texttt{assets/pics/}.
+
+\begin{verbatim}
+@startuml
+' Use Case Diagram - [Nama Proses Bisnis]
+actor "[Aktor]" as A
+rectangle "[Nama Aplikasi]" {
+  usecase "[Use Case 1]" as UC1
+  usecase "[Use Case 2]" as UC2
+}
+A --> UC1
+A --> UC2
+@enduml
+\end{verbatim}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-6-2-usecase-proses-bisnis.png}
+  \caption{Use Case Diagram \namaAplikasi{} -- {[Nama Proses Bisnis]}}
+\end{figure}
+
+% Duplikasi subsection di atas untuk proses bisnis tambahan
+
+% ============================================================
+% 3.6.3 Class Diagram (BAB3-08)
+% ============================================================
+\subsection{Class Diagram}
+
+\subsubsection{{[Nama Proses Bisnis]}}
+
+\paragraph{Instruksi PlantUML}
+
+Gunakan kode PlantUML berikut sebagai template untuk membuat Class Diagram
+\namaAplikasi{}. Salin kode ini ke editor PlantUML (misalnya \url{https://plantuml.com}),
+isi bagian yang ditandai \texttt{[...]} sesuai proses bisnis, lalu ekspor hasilnya
+sebagai PNG ke direktori \texttt{assets/pics/}.
+
+\begin{verbatim}
+@startuml
+' Class Diagram - [Nama Proses Bisnis]
+class "[NamaKelas1]" {
+  +[atribut]: [tipe]
+  +[metode](): [tipe]
+}
+class "[NamaKelas2]" {
+  +[atribut]: [tipe]
+}
+"[NamaKelas1]" --> "[NamaKelas2]"
+@enduml
+\end{verbatim}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-6-3-class-proses-bisnis.png}
+  \caption{Class Diagram \namaAplikasi{} -- {[Nama Proses Bisnis]}}
+\end{figure}
+
+% Duplikasi subsection di atas untuk proses bisnis tambahan
+
+% ============================================================
+% 3.6.4 Activity Diagram (BAB3-09)
+% ============================================================
+\subsection{Activity Diagram}
+
+\subsubsection{{[Nama Proses Bisnis]}}
+
+\paragraph{Instruksi PlantUML}
+
+Gunakan kode PlantUML berikut sebagai template untuk membuat Activity Diagram
+\namaAplikasi{}. Salin kode ini ke editor PlantUML (misalnya \url{https://plantuml.com}),
+isi bagian yang ditandai \texttt{[...]} sesuai proses bisnis, lalu ekspor hasilnya
+sebagai PNG ke direktori \texttt{assets/pics/}.
+
+\begin{verbatim}
+@startuml
+' Activity Diagram - [Nama Proses Bisnis]
+|[Aktor/Swimlane]|
+start
+:[Aktivitas 1];
+:[Aktivitas 2];
+if ([Kondisi?]) then (ya)
+  :[Aktivitas jika ya];
+else (tidak)
+  :[Aktivitas jika tidak];
+endif
+stop
+@enduml
+\end{verbatim}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-6-4-activity-proses-bisnis.png}
+  \caption{Activity Diagram \namaAplikasi{} -- {[Nama Proses Bisnis]}}
+\end{figure}
+
+% Duplikasi subsection di atas untuk proses bisnis tambahan
+
+% ============================================================
+% 3.6.5 Sequence Diagram (BAB3-10)
+% ============================================================
+\subsection{Sequence Diagram}
+
+\subsubsection{{[Nama Proses Bisnis]}}
+
+\paragraph{Instruksi PlantUML}
+
+Gunakan kode PlantUML berikut sebagai template untuk membuat Sequence Diagram
+\namaAplikasi{}. Salin kode ini ke editor PlantUML (misalnya \url{https://plantuml.com}),
+isi bagian yang ditandai \texttt{[...]} sesuai proses bisnis, lalu ekspor hasilnya
+sebagai PNG ke direktori \texttt{assets/pics/}.
+
+\begin{verbatim}
+@startuml
+' Sequence Diagram - [Nama Proses Bisnis]
+actor "[Pengguna]" as U
+participant "[Antarmuka]" as UI
+participant "[Backend/API]" as API
+participant "[Basis Data]" as DB
+U -> UI: [Aksi pengguna]
+UI -> API: [Request]
+API -> DB: [Query]
+DB --> API: [Response]
+API --> UI: [Data]
+UI --> U: [Tampilan]
+@enduml
+\end{verbatim}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab3-6-5-sequence-proses-bisnis.png}
+  \caption{Sequence Diagram \namaAplikasi{} -- {[Nama Proses Bisnis]}}
+\end{figure}
+
+% Duplikasi subsection di atas untuk proses bisnis tambahan

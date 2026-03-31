@@ -1,0 +1,108 @@
+% bab4.tex
+% Bab 4: Desain Basis Data
+% Diisi Phase 4 — BAB4-01 s/d BAB4-02
+
+\chapter{Desain Basis Data}
+
+\begin{table}[H]
+  \caption{Prompt Paragraf Pembuka Desain Basis Data}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Paragraf Pembuka Desain Basis Data} \\
+    \hline
+    Tuliskan uraian singkat, formal, dan sistematis sebagai pengantar Bab 4 -- Desain Basis Data dalam dokumen Software Requirement Specification (SRS) \namaAplikasi{}. Uraian harus berbentuk naratif, bukan poin-poin, dengan bahasa teknis sesuai gaya penulisan dokumen SRS. Jelaskan bahwa Bab 4 berisi rancangan basis data yang menjadi fondasi pengelolaan informasi dalam \namaAplikasi{}, mencakup model arsitektur data dan entitas data berdasarkan proses bisnis. Tegaskan bahwa bagian ini bertujuan memastikan integritas, konsistensi, dan keterpaduan data sehingga mendukung kebutuhan fungsional aplikasi serta interoperabilitas dengan sistem lain di lingkungan Sekretariat Jenderal DPR RI. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[1]
+
+% ============================================================
+% 4.1 Model Arsitektur Data (BAB4-01)
+% ============================================================
+\section{Model Arsitektur Data}
+
+\begin{table}[H]
+  \caption{Prompt Model Arsitektur Data}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Model Arsitektur Data} \\
+    \hline
+    Tuliskan bagian MODEL ARSITEKTUR DATA untuk dokumen Software Requirement Specification (SRS) \namaAplikasi{}. \newline
+ Jelaskan bahwa aplikasi ini menggunakan [teknologi untuk pertukaran data misal: API Gateway] sebagai pintu utama pertukaran data dengan dua tipe jalur utama: \newline
+ [Modul 1 dan Miodul 2] disimpan melalui API Gateway langsung ke [Database A]. \newline
+ [Fitur lainnya] diteruskan dari [API Gateway] ke [API Aplikasi Terkait], lalu disimpan ke [Database Aplikasi Terkait]. \newline
+ [Kustomisasi terkait arsitektur model data aplikasi sesuai dengan aplikasi yang dikembangkan] \newline
+ Tuliskan penjelasan dalam bentuk naratif formal sesuai gaya penulisan dokumen teknis. \newline
+ Setelah itu, buat diagram arsitektur data (menggunakan PlantUML ) yang menampilkan komponen: \newline
+ \namaAplikasi{} (mobile/web/desktop) \newline
+ [API Gateway] \newline
+ [Database A] (untuk fitur tertentu) \newline
+ [API X] \newline
+ [API Y] \newline
+ [API Z] \newline
+ [Database X] \newline
+ [Database Y] \newline
+ [Database Z] \newline
+ [Sesuaikan dengan komponen yang digunakan] \newline
+ Copy output blok PlantUML yang telah dihasilkan \newline
+ buka PlantUML online editor ( https://editor.plantuml.com/ ). \newline
+ Paste script PlantUML ke dalam editor dan klik Submit \newline
+ Simpan PlantUML script + gambar(PNG/SVG) + prompt ke repositori dokumen (versikan). \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+{[output isi disini]}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[draft,width=0.8\linewidth]{assets/pics/bab4-1-erd.png}
+  \caption{Entity Relationship Diagram (ERD) \namaAplikasi{}}
+\end{figure}
+
+% ============================================================
+% 4.2 Entitas Data Berdasarkan Proses Bisnis (BAB4-02)
+% ============================================================
+\section{Entitas Data Berdasarkan Proses Bisnis}
+
+\begin{table}[H]
+  \caption{Prompt Entitas Data Berdasarkan Proses Bisnis}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Entitas Data Berdasarkan Proses Bisnis} \\
+    \hline
+    Tuliskan bagian ENTITAS DATA BERDASARKAN PROSES BISNIS untuk dokumen SRS aplikasi \namaAplikasi{}. \newline
+ Jelaskan entitas utama yang dipakai pada proses bisnis: \newline
+ [Daftar Entitas yang akan dipakai, contoh : \newline
+ - Presensi (Check-in/out) \newline
+ - Catatan Harian \newline
+ - Cuti \newline
+ - Tiket \newline
+ - Pegawai \newline
+ - Info Kesehatan Pegawai \newline
+ ] \newline
+ Buat tabel dengan kolom: Proses Bisnis, Entitas Data, Atribut Utama (mengacu pada payload API), Database Penyimpanan. \newline
+ Pastikan dijelaskan bahwa entitas [Daftar Entitas] tersimpan di database aplikasi masing-masing. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\begin{table}[H]
+  \caption{Daftar Entitas Data \namaAplikasi{}}
+  \centering
+  \begin{tabularx}{\textwidth}{|c|X|X|X|}
+    \hline
+    \textbf{No} & \textbf{Nama Entitas} & \textbf{Atribut Utama} & \textbf{Deskripsi} \\
+    \hline
+    1 & {[Nama Entitas ke-1]} & {[Atribut utama entitas ke-1]} & {[Deskripsi singkat entitas ke-1]} \\
+    \hline
+    2 & {[Nama Entitas ke-2]} & {[Atribut utama entitas ke-2]} & {[Deskripsi singkat entitas ke-2]} \\
+    \hline
+    3 & {[Nama Entitas ke-3]} & {[Atribut utama entitas ke-3]} & {[Deskripsi singkat entitas ke-3]} \\
+    \hline
+  \end{tabularx}
+\end{table}

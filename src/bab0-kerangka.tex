@@ -1,0 +1,259 @@
+% bab0-kerangka.tex
+% Pra-bab: Kerangka Konseptual dan Klasifikasi Sistem
+% Diisi Phase 2 — PKKS-01 s/d PKKS-04
+
+\phantomsection
+\chapter*{Kerangka Konseptual dan Klasifikasi Sistem}
+\addcontentsline{toc}{chapter}{Kerangka Konseptual dan Klasifikasi Sistem}
+
+\begin{table}[H]
+  \caption{Prompt Kerangka Konseptual dan Klasifikasi System}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt deskripsi awal Kerangka Konseptual dan Klasifikasi System} \\
+    \hline
+    Tuliskan pengantar singkat untuk bab Kerangka Konseptual dan Klasifikasi Sistem
+    dalam dokumen SRS. Jelaskan bahwa bagian ini memuat landasan konseptual dan
+    klasifikasi \namaAplikasi{} sebagai sebuah sistem terpadu yang mengintegrasikan
+    berbagai [fitur/fungsi aplikasi] dalam satu platform. Sebutkan pula bahwa subbab
+    akan membahas definisi konseptual, dasar hukum dan regulasi, posisi aplikasi dalam
+    hierarki sistem informasi dan tabel klasifikasi berdasarkan dimensi pengguna dan
+    fungsi, serta representasi hierarki sistem. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[2]
+
+% ============================================================
+% A. Definisi Konseptual (PKKS-01)
+% ============================================================
+\phantomsection
+\section*{A. Definisi Konseptual}
+\addcontentsline{toc}{section}{A. Definisi Konseptual}
+
+\begin{table}[H]
+  \caption{Prompt Definisi Konseptual}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Definisi Konseptual} \\
+    \hline
+    Buatkan uraian formal mengenai definisi konseptual untuk istilah SuperApp, Layanan,
+    Sistem Informasi (SI), Aplikasi, dan Modul dengan mengacu pada dasar hukum berikut:
+    \begin{enumerate}
+      \item Surat Keputusan Sekretaris Jenderal DPR RI No. 2081 Tahun 2023 tentang
+            Penetapan Pedoman Pengelolaan Aplikasi Sekretariat Jenderal DPR RI.
+      \item Peraturan Sekretaris Jenderal DPR RI No. 9 Tahun 2021 tentang
+            Penyelenggaraan Sistem Pemerintahan Berbasis Elektronik (SPBE) di
+            lingkungan Sekretariat Jenderal DPR RI.
+      \item Keputusan Sekretaris Jenderal DPR RI No. 1870/SEKJEN/2025 tentang
+            Perubahan atas Keputusan Sekretaris Jenderal DPR RI No.
+            2559/SEKJEN/2024 tentang Pedoman Penerapan Manajemen Layanan Teknologi
+            Informasi sesuai ISO 20000.
+      \item Keputusan Sekretaris Jenderal DPR RI No. 2646/SEKJEN/2024 tentang
+            Penetapan Maklumat dan Standar Pelayanan Dukungan Kegiatan Dewan dan
+            Internal Sekretariat Jenderal Dewan Perwakilan Rakyat Republik Indonesia.
+      \item {[Dasar hukum lainnya terkait aplikasi yang akan dikembangkan]}
+    \end{enumerate}
+    Gunakan bahasa teknis, sistematis, dan sesuai gaya dokumen Software Requirement
+    Specification (SRS). Sertakan kutipan atau interpretasi regulasi untuk memperkuat
+    definisi, dan jelaskan perbedaan antar istilah tersebut dalam konteks pengelolaan
+    aplikasi dan layanan teknologi informasi di lingkungan Sekretariat Jenderal DPR RI. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[3]
+
+% ============================================================
+% B. Dasar Hukum dan Regulasi (PKKS-02)
+% ============================================================
+\phantomsection
+\section*{B. Dasar Hukum dan Regulasi}
+\addcontentsline{toc}{section}{B. Dasar Hukum dan Regulasi}
+
+\begin{table}[H]
+  \caption{Prompt Dasar Hukum dan Regulasi}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Dasar Hukum dan Regulasi} \\
+    \hline
+    Buatkan penjelasan formal mengenai dasar hukum dan regulasi yang melandasi
+    klasifikasi sistem, aplikasi, dan layanan di lingkungan Sekretariat Jenderal
+    DPR RI. Gunakan referensi berikut:
+    \begin{enumerate}
+      \item Surat Keputusan Sekretaris Jenderal DPR RI No. 2081 Tahun 2023 tentang
+            Penetapan Pedoman Pengelolaan Aplikasi Sekretariat Jenderal DPR RI.
+      \item Peraturan Sekretaris Jenderal DPR RI No. 9 Tahun 2021 tentang
+            Penyelenggaraan Sistem Pemerintahan Berbasis Elektronik (SPBE) di
+            Lingkungan Sekretariat Jenderal DPR RI.
+      \item Keputusan Sekretaris Jenderal DPR RI No. 1870/SEKJEN/2025 tentang
+            Perubahan atas Keputusan Sekretaris Jenderal DPR RI No.
+            2559/SEKJEN/2024 tentang Pedoman Penerapan Manajemen Layanan Teknologi
+            Informasi sesuai Standar ISO 20000.
+      \item Keputusan Sekretaris Jenderal DPR RI No. 2646/SEKJEN/2024 tentang
+            Penetapan Maklumat dan Standar Pelayanan Dukungan Kegiatan Dewan dan
+            Internal Sekretariat Jenderal Dewan Perwakilan Rakyat Republik Indonesia.
+      \item {[Dasar hukum lainnya terkait aplikasi yang akan dikembangkan]}
+    \end{enumerate}
+    Susun uraian secara sistematis sesuai gaya dokumen Software Requirement
+    Specification (SRS) dengan struktur:
+    \begin{enumerate}
+      \item Sebutkan regulasi yang menjadi landasan.
+      \item Jelaskan substansi pengaturannya yang relevan dengan klasifikasi
+            sistem/aplikasi.
+      \item Kaitkan antar regulasi untuk menunjukkan konsistensi kerangka hukum
+            (misalnya integrasi SPBE dengan manajemen layanan TI berbasis ISO 20000).
+      \item Berikan kesimpulan bahwa \namaAplikasi{} dan aplikasi terkait berada dalam
+            kerangka hukum yang jelas dan terstandar.
+    \end{enumerate} \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[4]
+
+\noindent Daftar regulasi yang diidentifikasi:
+\begin{itemize}
+  \item {[Regulasi 1 --- Nomor dan Nama Peraturan]}
+  \item {[Regulasi 2 --- Nomor dan Nama Peraturan]}
+  \item {[Regulasi 3 --- Nomor dan Nama Peraturan]}
+\end{itemize}
+
+% ============================================================
+% C. Klasifikasi [Nama Aplikasi] dalam Hierarki Sistem (PKKS-03)
+% ============================================================
+\phantomsection
+\section*{C. Klasifikasi \namaAplikasi{} dalam Hierarki Sistem}
+\addcontentsline{toc}{section}{C. Klasifikasi \namaAplikasi{} dalam Hierarki Sistem}
+
+\begin{table}[H]
+  \caption{Prompt Klasifikasi Aplikasi dalam hierarki sistem}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Klasifikasi \namaAplikasi{} dalam Hierarki Sistem} \\
+    \hline
+    Buatkan uraian formal mengenai klasifikasi \namaAplikasi{} dalam hierarki sistem
+    aplikasi di lingkungan Sekretariat Jenderal DPR RI. Gunakan pendekatan berdasarkan:
+    \begin{enumerate}
+      \item Surat Keputusan Sekretaris Jenderal DPR RI No. 2081 Tahun 2023 tentang
+            Penetapan Pedoman Pengelolaan Aplikasi.
+      \item Peraturan Sekretaris Jenderal DPR RI No. 9 Tahun 2021 tentang
+            Penyelenggaraan SPBE.
+      \item Keputusan Sekretaris Jenderal DPR RI No. 1870/SEKJEN/2025 tentang
+            Pedoman Penerapan Manajemen Layanan TI sesuai ISO 20000.
+      \item {[Dasar hukum lainnya terkait aplikasi yang akan dikembangkan]}
+    \end{enumerate}
+    Struktur penjelasan:
+    \begin{enumerate}
+      \item Definisikan secara umum konsep hierarki sistem aplikasi di lingkungan
+            Setjen DPR RI (misalnya: sistem inti, sistem pendukung, sistem integratif).
+      \item Jelaskan peran \namaAplikasi{} sebagai [fungsi SuperApp/Layanan/SI/Aplikasi
+            yang akan dikembangkan].
+      \item Tempatkan \namaAplikasi{} dalam hierarki sistem, misalnya: [buat per poin
+            hierarki aplikasi yang dibangun mulai dari SuperApp sampai Infrastruktur,
+            contohnya: Lapisan SuperApp/Portal Utama, Lapisan Layanan, Lapisan Sistem
+            Informasi, Lapisan Modul/Menu, Lapisan Infrastruktur \& Manajemen Layanan].
+      \item Tekankan bahwa klasifikasi ini sejalan dengan prinsip SPBE (interoperabilitas,
+            efisiensi, standardisasi) dan pedoman pengelolaan aplikasi Setjen DPR RI.
+      \item Akhiri dengan kesimpulan bahwa \namaAplikasi{} menempati posisi strategis
+            dalam ekosistem sistem informasi Setjen DPR RI.
+    \end{enumerate} \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[5]
+
+\paragraph*{Tabel Klasifikasi}
+
+\begin{table}[H]
+  \caption{Prompt Tabel Klasifikasi}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Tabel Klasifikasi} \\
+    \hline
+    Buatkan tabel klasifikasi hierarki \namaAplikasi{} dengan struktur kolom berikut:
+    \begin{enumerate}
+      \item Level SuperApp $\to$ menampilkan \namaAplikasi{} sebagai pusat (SuperApp).
+            *jika ada di level SuperApp
+      \item Level Layanan $\to$ menunjukkan layanan atau fitur yang disediakan
+            \namaAplikasi{}.
+      \item Level Sistem Informasi $\to$ menunjukkan sistem informasi yang terintegrasi
+            dengan \namaAplikasi{}.
+      \item Level Aplikasi $\to$ menunjukkan aplikasi turunan yang ada dalam
+            \namaAplikasi{}.
+      \item Level Modul/Menu $\to$ menunjukkan daftar modul atau menu yang tersedia
+            pada setiap aplikasi.
+    \end{enumerate}
+    Formatkan tabel dengan gaya resmi/teknis agar sesuai untuk dokumen SRS. Pastikan
+    \namaAplikasi{} ditampilkan di baris paling atas sebagai SuperApp jika memang
+    SuperApp, dan aplikasi terkait di bawahnya sebagai bagian dari hierarki. \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\lipsum[6]
+
+% ============================================================
+% D. Representasi Hierarki (PKKS-04)
+% ============================================================
+\phantomsection
+\section*{D. Representasi Hierarki}
+\addcontentsline{toc}{section}{D. Representasi Hierarki}
+
+\begin{table}[H]
+  \caption{Prompt Representasi Hierarki}
+  \centering
+  \begin{tabularx}{\textwidth}{|X|}
+    \hline
+    \textbf{Prompt Representasi Hierarki} \\
+    \hline
+    Buatkan tree node hierarki \namaAplikasi{} berdasarkan tabel klasifikasi berikut:
+    [Tabel Klasifikasi]
+
+    Struktur mind map harus ditampilkan dengan hierarki:
+    \begin{enumerate}
+      \item SuperApp
+      \item Layanan
+      \item SI
+      \item Aplikasi
+      \item Modul/Menu
+    \end{enumerate}
+    Hasilkan dalam bentuk PlantUML mindmap agar bisa langsung divisualisasikan.
+    \begin{enumerate}
+      \item Copy output blok PlantUML yang telah dihasilkan, buka PlantUML online
+            editor (\texttt{https://editor.plantuml.com/}).
+      \item Paste script PlantUML ke dalam editor dan klik Submit.
+      \item Simpan PlantUML script + gambar (PNG/SVG) + prompt ke repositori dokumen
+            (versikan).
+    \end{enumerate} \\
+    \hline
+  \end{tabularx}
+\end{table}
+
+\paragraph{Instruksi PlantUML untuk Diagram Hierarki Sistem:}
+
+Gunakan sintaks mindmap PlantUML berikut untuk merepresentasikan hierarki
+\namaAplikasi{} dalam ekosistem sistem yang lebih besar. Render diagram menggunakan
+PlantUML dan simpan hasil gambar ke \texttt{assets/pics/hierarki-sistem.png}.
+
+\begin{verbatim}
+@startmindmap
+* [SuperApp / Platform Induk]
+** [Layanan 1]
+*** [SI: Nama Sistem Informasi 1]
+**** [Aplikasi: Nama Aplikasi 1]
+***** [Modul/Menu: Nama Modul 1]
+***** [Modul/Menu: Nama Modul 2]
+** [Layanan 2]
+*** [SI: Nama Sistem Informasi 2]
+@endmindmap
+\end{verbatim}
+
+\lipsum[7]

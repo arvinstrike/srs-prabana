@@ -1,0 +1,29 @@
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.bcf
+*.run.xml
+main.pdf
+
+# Editor temp files
+*~
+.DS_Store
+
+# LibreOffice / OpenOffice lock files
+.~lock.*
+
+# Tool internal state
+.planning/
+.claude/

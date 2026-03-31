@@ -1,0 +1,216 @@
+\documentclass[a4paper,12pt,oneside]{report}
+
+% === KONFIGURASI: Ganti nilai di bawah ini ===
+\newcommand{\namaAplikasi}{[Nama Aplikasi]}
+\newcommand{\namaInstitusi}{Pusat Teknologi dan Informasi Sekretariat Jenderal Dewan Perwakilan Rakyat Republik Indonesia}
+% =============================================
+
+% ============================================================
+% Encoding dan bahasa (wajib untuk pdfLaTeX + Bahasa Indonesia)
+% ============================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[indonesian, provide=*]{babel}
+
+% ============================================================
+% Layout halaman
+% ============================================================
+\usepackage[a4paper, top=3cm, bottom=3.5cm, left=3cm, right=2.5cm, includefoot]{geometry}
+
+% ============================================================
+% Tabel
+% ============================================================
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{tabularx}
+
+% ============================================================
+% Grafis
+% ============================================================
+\usepackage{graphicx}
+\graphicspath{{assets/pics/}}
+
+% ============================================================
+% Header dan Footer
+% ============================================================
+\usepackage{fancyhdr}
+\setlength{\headheight}{14pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{\small Halaman | \thepage}
+\fancyfoot[C]{%
+  \setlength{\fboxsep}{5pt}%
+  \fbox{%
+    \begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+      \footnotesize
+      \textbf{\textcopyright\ 2023, Pusat Teknologi dan Informasi}\quad
+      Template Dokumen ini dan informasi yang dimilikinya adalah bersifat rahasia.
+      Dilarang mereproduksi dokumen ini tanpa diketahui oleh Pusat Teknologi dan
+      Informasi Setjen DPR RI.
+    \end{minipage}%
+  }%
+}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Halaman kosong (clearpage) tidak menampilkan header/footer
+\fancypagestyle{plain}{%
+  \fancyhf{}
+  \rhead{\small Halaman | \thepage}
+  \fancyfoot[C]{%
+    \setlength{\fboxsep}{5pt}%
+    \fbox{%
+      \begin{minipage}{\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax}
+        \footnotesize
+        \textbf{\textcopyright\ 2023, Pusat Teknologi dan Informasi}\quad
+        Template Dokumen ini dan informasi yang dimilikinya adalah bersifat rahasia.
+        Dilarang mereproduksi dokumen ini tanpa diketahui oleh Pusat Teknologi dan
+        Informasi Setjen DPR RI.
+      \end{minipage}%
+    }%
+  }
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0pt}
+}
+
+% ============================================================
+% Daftar Isi — format entri LoF dan LoT dengan prefix "Gambar" / "Tabel"
+% ============================================================
+\usepackage{tocloft}
+\renewcommand{\cftfigpresnum}{Gambar~}
+\setlength{\cftfignumwidth}{5.5em}
+\renewcommand{\cfttabpresnum}{Tabel~}
+\setlength{\cfttabnumwidth}{4.5em}
+
+% ============================================================
+% Hyperlinks dan PDF bookmarks — HARUS dimuat terakhir
+% ============================================================
+\usepackage{float}       % enables [H] specifier — place table exactly here
+\usepackage[hidelinks]{hyperref}
+\usepackage{lipsum}
+
+\begin{document}
+
+% ============================================================
+% Cover Page (FRONT-01)
+% ============================================================
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{1.5cm}
+  {\LARGE\bfseries Software Requirement Specification (SRS)\par}
+  \vspace{1.5cm}
+  % Placeholder logo institusi
+  
+  \includegraphics[width=3.5cm]{logo-setjen-dpr.png}\\
+  \vspace{2cm}
+
+
+  % \fbox{%
+  %   \parbox{4cm}{%
+  %     \centering\vspace{2cm}
+  %     {\small [Logo Institusi]}
+  %     \vspace{2cm}
+  %   }%
+  % }
+  \vspace{1.5cm}
+
+  {\Large\namaAplikasi\par}
+  \vfill
+  {\normalsize\namaInstitusi\par}
+  \vspace{2cm}
+\end{titlepage}
+
+% ============================================================
+% Front matter: penomoran romawi kecil
+% ============================================================
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+% ============================================================
+% Halaman Sejarah Dokumen (FRONT-02)
+% ============================================================
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Sejarah Dokumen}
+\begin{center}
+  {\large\bfseries SEJARAH DOKUMEN\par}
+\end{center}
+\vspace{1cm}
+
+\begin{center}
+  \textbf{PEMBUATAN DOKUMEN}
+\end{center}
+\begin{tabularx}{\textwidth}{|c|c|X|X|}
+  \hline
+  \textbf{Versi} & \textbf{Tanggal Pembuatan} & \textbf{Dibuat Oleh} & \textbf{Nama File} \\
+  \hline
+  1.0 & {[Tanggal]} & {[Nama]} & SRS-\namaAplikasi{}.docx \\
+  \hline
+      &             &          &                          \\
+  \hline
+\end{tabularx}
+
+\vspace{1cm}
+\begin{center}
+  \textbf{PERUBAHAN DOKUMEN}
+\end{center}
+\begin{tabularx}{\textwidth}{|c|c|X|X|}
+  \hline
+  \textbf{Versi} & \textbf{Tanggal Perubahan} & \textbf{Diubah Oleh} & \textbf{Catatan Perubahan} \\
+  \hline
+                 &                            &                      &                            \\
+  \hline
+                 &                            &                      &                            \\
+  \hline
+                 &                            &                      &                            \\
+  \hline
+\end{tabularx}
+
+% ============================================================
+% Daftar Isi (FRONT-03)
+% ============================================================
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Daftar Isi}
+\tableofcontents
+
+% ============================================================
+% Daftar Gambar
+% ============================================================
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Daftar Gambar}
+\listoffigures
+
+% ============================================================
+% Daftar Tabel (FRONT-04)
+% ============================================================
+\clearpage
+\phantomsection
+\addcontentsline{toc}{chapter}{Daftar Tabel}
+\listoftables
+
+% ============================================================
+% Mulai konten: penomoran arabic dari halaman 1
+% ============================================================
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+% ------------------------------------------------------------
+% Pra-bab
+% ------------------------------------------------------------
+\input{src/bab0-kerangka}
+
+% Bab utama
+\input{src/bab1}
+\input{src/bab2}
+\input{src/bab3}
+\input{src/bab4}
+\input{src/bab5}
+\input{src/bab6}
+
+\end{document}
